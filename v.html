@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ayyan Jawed - Resume</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+      body {
+        background: #f8fafc;
+        padding: 30px;
+        color: #1e293b;
+      }
+      .resume {
+        max-width: 1100px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 320px 1fr;
+        gap: 20px;
+      }
+      .sidebar,
+      .main {
+        background: #fff;
+        border: 1px solid #e2e8f0;
+        border-radius: 18px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+      }
+      .sidebar {
+        padding: 35px 28px;
+      }
+      .main {
+        padding: 40px;
+      }
+      .profile {
+        text-align: center;
+        margin-bottom: 25px;
+      }
+      .profile img {
+        padding-top: 10px;
+        width: 130px;
+        height: 130px;
+        border-radius: 50%;
+        border: 4px solid #dbeafe;
+        object-fit: cover;
+      }
+      .profile h1 {
+        margin-top: 15px;
+        font-size: 27px;
+        color: #0f172a;
+      }
+      .profile p {
+        color: #64748b;
+      }
+      .section {
+        margin-top: 28px;
+      }
+      .section h2,
+      .main-section h2 {
+        margin-bottom: 15px;
+        color: #0f172a;
+      }
+      .contact p,
+      .languages p {
+        font-size: 14px;
+        color: #475569;
+        margin-bottom: 8px;
+      }
+      .skills-list span {
+        display: inline-block;
+        background: #eff6ff;
+        border: 1px solid #bfdbfe;
+        color: #2563eb;
+        padding: 7px 12px;
+        border-radius: 999px;
+        margin: 4px;
+        font-size: 13px;
+      }
+      .main-section {
+        margin-bottom: 30px;
+      }
+      .summary {
+        line-height: 1.8;
+        color: #475569;
+      }
+      .card {
+        border: 1px solid #e2e8f0;
+        border-left: 4px solid #2563eb;
+        border-radius: 12px;
+        padding: 18px;
+        margin-bottom: 14px;
+      }
+      .card h3 {
+        margin-bottom: 6px;
+      }
+      .card h4 {
+        font-size: 14px;
+        color: #64748b;
+        margin-bottom: 10px;
+      }
+      .card ul {
+        padding-left: 18px;
+      }
+      .card li {
+        margin-bottom: 6px;
+        color: #475569;
+      }
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .tag {
+        background: #eff6ff;
+        border: 1px solid #bfdbfe;
+        color: #2563eb;
+        padding: 8px 12px;
+        border-radius: 999px;
+        font-size: 13px;
+      }
+      @media (max-width: 900px) {
+        .resume {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="resume">
+      <div class="sidebar">
+        <div class="profile">
+          <img src="logo.jpg" alt="Profile" />
+          <h1>Muhammad Ayyan Jawed</h1>
+          <p>Junior Web Developer</p>
+        </div>
+
+        <div class="section contact">
+          <h2>Contact</h2>
+          <p>📧 xyz123@gmail.com</p>
+          <p>📱 +92 XXX XXXXXXX</p>
+          <p>📍 Karachi, Pakistan</p>
+        </div>
+
+        <div class="section">
+          <h2>Technical Skills</h2>
+          <div class="skills-list">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>PHP</span>
+            <span>Laravel</span>
+            <span>MySQL</span>
+          </div>
+        </div>
+
+        <div class="section languages">
+          <h2>Languages</h2>
+          <p>Urdu - Native</p>
+          <p>English - Intermediate</p>
+        </div>
+      </div>
+
+      <div class="main">
+        <div class="main-section">
+          <h2>Professional Summary</h2>
+          <p class="summary">
+            I am a student and beginner web developer with knowledge of HTML,
+            CSS, JavaScript, PHP, Laravel, and MySQL. I enjoy creating websites
+            and learning new technologies. Currently looking for an internship
+            opportunity to improve my skills and gain real-world experience.
+          </p>
+        </div>
+
+        <div class="main-section">
+          <h2>Education</h2>
+          <div class="card">
+            <h3>Matriculation (Computer Science)</h3>
+            <h4>Current Student</h4>
+            <ul>
+              <li>Studying Computer Science.</li>
+              <li>Interested in Web Development and Programming.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="main-section">
+          <h2>Projects</h2>
+
+          <div class="card">
+            <h3>Portfolio Website</h3>
+            <ul>
+              <li>Created using HTML, CSS and JavaScript.</li>
+              <li>Shows my skills and projects.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Student Management System</h3>
+            <ul>
+              <li>Created using PHP and MySQL.</li>
+              <li>Used to add, edit and delete student records.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Laravel Blog Website</h3>
+            <ul>
+              <li>Created with Laravel framework.</li>
+              <li>Users can view and manage blog posts.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="main-section">
+          <h2>Soft Skills</h2>
+          <div class="tags">
+            <span class="tag">Problem Solving</span>
+            <span class="tag">Communication</span>
+            <span class="tag">Teamwork</span>
+            <span class="tag">Fast Learner</span>
+            <span class="tag">Time Management</span>
+          </div>
+        </div>
+
+        <div class="main-section">
+          <h2>Career Objective</h2>
+          <p class="summary">
+            Looking for a web development internship where I can learn from
+            experienced developers, improve my technical skills, and gain
+            practical experience.
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
